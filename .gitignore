@@ -6,3 +6,18 @@
 # Ignore all files in the "temp" directory
 /temp/*
 
+*.exe
+*.log
+*.tmp
+
+.venv
+__pycache__/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore VSCode settings
+.vscode/
+
+# Ignore Python bytecode files
+*.pyc
