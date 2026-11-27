@@ -1,0 +1,8 @@
+pandas
+numpy
+gurobipy
+matplotlib
+seaborn
+
+pytest
+numba
